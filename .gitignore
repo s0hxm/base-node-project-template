@@ -3,3 +3,7 @@ whatever folders/ files are mentioned here are not reflected in our git reposito
 node_modules/          
 .env
 combined.log
+src/config/config.json
+
+
+
