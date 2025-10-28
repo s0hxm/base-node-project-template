@@ -26,5 +26,31 @@ a closer look at `src`
 
 inside `src/config` folder create a file config.json and write the following code.
 if setting up development environment, write the name of your username and pass of your db, also mention the dialect of the db.
+
+{
+  "development": {
+    "username": "root",
+    "password": "soham123",
+    "database": "database_development",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "root",
+    "password": null,
+    "database": "database_test",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "root",
+    "password": null,
+    "database": "database_production",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  }
+}
+
+
 ** in case of testing/ prod environment replace the host with the hosted db url
 
